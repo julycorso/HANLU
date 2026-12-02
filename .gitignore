@@ -1,0 +1,12 @@
+# Archivos temporales
+temp/
+
+# Registros
+*.log
+
+# Configuraciones locales
+.env.local
+
+# Claves SSH locales
+/july07
+/july07.pub
