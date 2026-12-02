@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelería HANLU</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff8f3;
+            color: #49332d;
+        }
+
+        header {
+            background: #6b3e35;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: #f2d6c9;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #6b3e35;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 7px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        .productos {
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .producto {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            width: 250px;
+            box-shadow: 0 3px 12px #00000012;
+        }
+
+        .producto h3 {
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #6b3e35;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HANLU</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="inicio">
+        <h2>Pastelería HANLU</h2>
+        <p>Endulzamos tus momentos especiales con sabor y creatividad.</p>
+        <a class="btn" href="#productos">Conoce nuestros productos</a>
+    </section>
+
+    <section id="nosotros">
+        <h2>Sobre nosotros</h2>
+        <p>Somos una pastelería dedicada a elaborar productos deliciosos
+        para compartir momentos inolvidables.</p>
+    </section>
+
+    <section id="productos">
+        <h2>Nuestros productos</h2>
+        <div class="productos">
+            <article class="producto">
+                <h3>🎂 Tortas</h3>
+                <p>Preparaciones especiales para tus celebraciones.</p>
+            </article>
+
+            <article class="producto">
+                <h3>🧁 Cupcakes</h3>
+                <p>Pequeños detalles llenos de dulzura.</p>
+            </article>
+
+            <article class="producto">
+                <h3>🍪 Galletas</h3>
+                <p>Deliciosas opciones para compartir.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <p>Pastelería HANLU: creando momentos dulces.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Pastelería HANLU. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
